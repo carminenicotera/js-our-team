@@ -36,3 +36,26 @@ const teamMembers = [
     img: "img/female3.png"
   }
 ];
+
+const rowEl = document.querySelector('section.team .row')
+let cols = '';
+for (let i = 0; i < teamMembers.length; i++) {
+  const memberTeam = teamMembers[i];
+  console.log(memberTeam);
+  const { name, role, email, img } = memberTeam;
+  const markup = `<div class="col">
+                <div class="card rounded-0 border-0 bg-white">
+                  <img class="card-img" src="${img}" alt="">
+                  <div class="card-body">
+                    <h2 class="class-title">${name}</h2>
+                    <div class="role">${role}</div>
+                    <div class="email">${email}</div>
+                  </div>
+                </div>
+              </div>
+  `
+  console.log(markup);
+  
+  cols += markup;
+}
+rowEl.innerHTML = cols;
