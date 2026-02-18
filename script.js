@@ -44,15 +44,21 @@ for (let i = 0; i < teamMembers.length; i++) {
   console.log(memberTeam);
   const { name, role, email, img } = memberTeam;
   const markup = `<div class="col">
-                <div class="card rounded-0 border-0 bg-white">
-                  <img class="card-img" src="${img}" alt="">
-                  <div class="card-body">
-                    <h2 class="class-title">${name}</h2>
-                    <div class="role">${role}</div>
-                    <div class="email">${email}</div>
-                  </div>
-                </div>
-              </div>
+  <div class="card bg-black h-100">
+  <div class="row g-0 h-100">
+    <div class="col-4">
+      <img src="${img}" class="img-fluid rounded-start h-100" style="object-fit: cover;" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title text-light">${name}</h5>
+        <p class="card-text text-light">${role}</p>
+        <p class="card-text text-primary">${email}</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
   `
   console.log(markup);
   
